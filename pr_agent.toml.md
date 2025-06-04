@@ -100,6 +100,7 @@ extra_instructions = "Speak German and English in your responses. Use emojis. Be
 # minimal_commits_for_incremental_review = 0
 # minimal_minutes_for_incremental_review = 0
 # enable_intro_text = true
+num_max_findings = 3
 enable_help_text = false # Determines whether to include help text in the PR review. Enabled by defaulttrue
 
 # 🟪🟪🟪🟪🟪🟪🟪🟪🟪🟪🟪🟪🟪🟪🟪
@@ -122,9 +123,9 @@ extra_instructions = "Speak German and English in your responses. Use emojis. Be
 # publish_description_as_comment_persistent = true
 
 # 🟪 changes walkthrough section
-# enable_semantic_files_types = true
-# collapsible_file_list = 'adaptive' # true, false, 'adaptive'
-# collapsible_file_list_threshold = 6
+enable_semantic_files_types = true
+collapsible_file_list = 'adaptive' # true, false, 'adaptive'
+collapsible_file_list_threshold = 6
 inline_file_summary = true # false, true, 'table'
 
 # 🟪 markers
