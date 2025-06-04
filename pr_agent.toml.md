@@ -6,7 +6,7 @@
 [config]
 
 # 🟪 model
-# model = "o4-mini"
+# model = "gemini-2.5-pro"
 # fallback_models = ["gpt-4.1"]
 # model_weak = "gpt-4o" # optional, a weaker model to use for some easier tasks
 # custom_reasoning_model = false # when true, disables system messages and temperature controls for models that don't support chat-style inputs
@@ -111,7 +111,7 @@ publish_labels = true
 # add_original_user_description = true
 # generate_ai_title = true
 # use_bullet_points = true
-extra_instructions = "Speak German and English in your responses. Use emojis. Be verbose, and then include a ELI5 and a TLDR version of the response."
+extra_instructions = "Speak German and English in your responses. Use emojis. Be verbose, and then include a ELI5 and a TLDR version of the response. Include a new section titled 'Modified files grouped by path'. This should be a table."
 # enable_pr_type = true
 # final_update_message = true
 # enable_help_text = true
